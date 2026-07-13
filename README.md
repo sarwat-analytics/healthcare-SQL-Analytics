@@ -135,7 +135,7 @@ The raw CSV was imported as a staging table (`raw_healthcare`) and cleaned into 
 
 ## Learning Context
 
-This project is part of a personalized **10-Week Healthcare Data Analytics** learning path combining two ELVTR courses by Jesse Andrist (Director of Data & Analytics, Mayo Clinic Rochester).
+This project is part of a self-designed **10-Week Healthcare Data Analytics** learning path inspired by industry best practices in healthcare analytics.
 
 **Phase completed:** Week 2 — Healthcare Data Structures + SQL
 
