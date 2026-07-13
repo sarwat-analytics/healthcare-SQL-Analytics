@@ -1,0 +1,5 @@
+# Exclude large dataset files
+*.csv
+
+# Mac system files
+.DS_Store
